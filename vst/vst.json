@@ -1,4 +1,5 @@
 {
+  "browser_images": "../browser_images",
   "name": "Machinemodule", "vendor": "sd88me", "uid": "MdOn", "version": 1000,
   "so": "machinedrum_one.so",
   "params": "params.json", "custom_skin": true,
